@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.custom-card {
+  background-color: #1e293b;
+  border: none;
+  border-radius: 10px;
+}
+
+.progress {
+  height: 6px;
+  border-radius: 5px;
+}
+
+.process-flow .box {
+  padding: 15px;
+  color: #000;
+  font-weight: bold;
+  border-radius: 5px;
+  min-width: 180px;
+}
+
+.bg-success {
+  background-color: #16a34a !important;
+  color: white !important;
+}
+.bg-warning {
+  background-color: #facc15 !important;
+  color: black !important;
+}
+.bg-danger {
+  background-color: #ef4444 !important;
+}
+.bg-primary {
+  background-color: #2563eb !important;
+}
+
+.connector {
+  width: 2px;
+  height: 30px;
+  background-color: #9ca3af;
+  margin: 0 auto;
+}
+h6,
+h5 {
+  color: white;
+}
